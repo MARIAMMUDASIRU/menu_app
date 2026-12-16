@@ -24,3 +24,17 @@ const topDesserts = [
     price: "$6.00",
   },
 ];
+
+function App() {
+  const listItems = topDesserts.map((dessert) => {
+    const itemText = `${dessert.title} - ${dessert.price}`;
+    return <li>{itemText}</li>;
+  });
+  return (
+    <div>
+      <ul>{listItems}</ul>
+    </div>
+  );
+}
+
+export default App;
