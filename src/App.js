@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
-
-export default App;
+const topDesserts = [
+  {
+    id: "1",
+    title: "Tiramisu",
+    description: "The best tiramisu in town",
+    image:
+      "https://i.pinimg.com/1200x/b7/46/ee/b746ee2653c180da2c34f6cfb3df2570.jpg",
+    price: "$5.00",
+  },
+  {
+    id: "2",
+    title: "Lemon Ice Cream",
+    description: "Mind blowing taste",
+    image:
+      "https://i.pinimg.com/736x/fe/df/68/fedf68f94f2ff8eed1c779e111ce0e03.jpg",
+    price: "$4.50",
+  },
+  {
+    id: "3",
+    title: "Chocolate mousse",
+    description: "Chocolate goodness",
+    image:
+      "https://i.pinimg.com/736x/4e/77/75/4e7775d548b5954bafe04b7c5ef8e190.jpg",
+    price: "$6.00",
+  },
+];
