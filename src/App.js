@@ -1,7 +1,8 @@
 const topDesserts = [
   {
     id: "1",
-    title: "Tiramisu",
+    name: "Tiramisu",
+    calories: 400,
     description: "The best tiramisu in town",
     image:
       "https://i.pinimg.com/1200x/b7/46/ee/b746ee2653c180da2c34f6cfb3df2570.jpg",
@@ -9,7 +10,8 @@ const topDesserts = [
   },
   {
     id: "2",
-    title: "Lemon Ice Cream",
+    name: "Lemon Ice Cream",
+    calories: 200,
     description: "Mind blowing taste",
     image:
       "https://i.pinimg.com/736x/fe/df/68/fedf68f94f2ff8eed1c779e111ce0e03.jpg",
@@ -17,17 +19,26 @@ const topDesserts = [
   },
   {
     id: "3",
-    title: "Chocolate mousse",
+    name: "Chocolate mousse",
+    calories: 300,
     description: "Chocolate goodness",
     image:
       "https://i.pinimg.com/736x/4e/77/75/4e7775d548b5954bafe04b7c5ef8e190.jpg",
     price: "$6.00",
   },
+  {
+    id: "4",
+    name: "Cheesecake",
+    image:
+      "https://i.pinimg.com/736x/4e/77/75/4e7775d548b5954bafe04b7c5ef8e190.jpg",
+    calories: 600,
+    price: "$8.00",
+  },
 ];
 
 function App() {
   const listItems = topDesserts.map((dessert) => {
-    const itemText = `${dessert.title} - ${dessert.price}`;
+    const itemText = `${dessert.name} - ${dessert.price}`;
     return <li>{itemText}</li>;
   });
   return (
