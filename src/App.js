@@ -1,3 +1,5 @@
+import DessertsList from "./components/DessertsList";
+
 const topDesserts = [
   {
     id: "1",
@@ -44,6 +46,7 @@ function App() {
   return (
     <div>
       <ul>{listItems}</ul>
+      <DessertsList data={topDesserts} />
     </div>
   );
 }
